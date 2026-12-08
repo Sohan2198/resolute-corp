@@ -16,7 +16,8 @@ const DEFAULT_IMAGE = `${ORIGIN}/assets/img/banner-1-share.jpg`;
 const DEFAULT_IMAGE_ALT = 'Resolute Group: Fuelling innovation. Empowering tomorrow.';
 const DEFAULT_ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1';
 
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// "&" stays a plain "&" unless a letter, digit or # follows it, where it could start an entity (as in api/blog-page.js).
+const esc = (s) => String(s).replace(/&(?=[#A-Za-z0-9])|[<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 /** Same tags as src/site/Seo.js. */
 function seoTags({ title, description, path: pagePath, robots, keywords, ogType = 'website', image, imageAlt, jsonLd }) {

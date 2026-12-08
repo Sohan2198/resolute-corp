@@ -11,8 +11,9 @@ const DEFAULT_IMAGE = `${ORIGIN}/assets/img/banner-1-share.jpg`;
 const DEFAULT_ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1';
 const FIELDS = ['title', 'excerpt', 'banner', 'metaTitle', 'metaDescription', 'metaKeywords', 'metaRobots'];
 
-// Apostrophes stay as they are (attributes use double quotes), so View Page Source reads naturally.
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Escapes for HTML so View Page Source reads naturally: apostrophes stay as they are (attributes use double
+// quotes), and "&" stays a plain "&" unless a letter, digit or # follows it, where it could start an entity.
+const esc = (s) => String(s).replace(/&(?=[#A-Za-z0-9])|[<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
 const plainText = (html) => String(html || '')
   .replace(/<[^>]*>/g, ' ')
