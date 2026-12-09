@@ -499,9 +499,10 @@
   },
   "delhiToofans": {
     "path": "/portfolio/delhi-toofans",
-    "title": "Delhi Toofans | Resolute Group Portfolio",
-    "description": "Delhi Toofans compete in the Prime Volleyball League, building India's volleyball culture and homegrown talent. A Resolute Sports team, part of Resolute Group.",
-    "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+    "title": "Delhi Toofans | Delhi Toofans Compete in the Prime Volleyball League",
+    "description": "Delhi Toofans is a Prime Volleyball League franchise owned by Resolute Sports under Resolute Corp, focused on developing homegrown volleyball talent in India.",
+    "keywords": "Delhi toofans, prime volleyball league, Delhi Toofans Prime Volleyball League, Prime Volleyball League team Delhi, Resolute Sports volleyball team",
+    "robots": "index,follow",
     "ogType": "website",
     "image": "https://www.resolutecorp.in/assets/img/banner-1-share.jpg",
     "imageAlt": "Resolute Group: Fuelling innovation. Empowering tomorrow.",
@@ -512,8 +513,8 @@
           "@type": "WebPage",
           "@id": "https://www.resolutecorp.in/portfolio/delhi-toofans#webpage",
           "url": "https://www.resolutecorp.in/portfolio/delhi-toofans",
-          "name": "Delhi Toofans | Resolute Group Portfolio",
-          "description": "Delhi Toofans compete in the Prime Volleyball League, building India's volleyball culture and homegrown talent. A Resolute Sports team, part of Resolute Group.",
+          "name": "Delhi Toofans | Delhi Toofans Compete in the Prime Volleyball League",
+          "description": "Delhi Toofans is a Prime Volleyball League franchise owned by Resolute Sports under Resolute Corp, focused on developing homegrown volleyball talent in India.",
           "inLanguage": "en-IN",
           "isPartOf": {
             "@id": "https://www.resolutecorp.in/#website"
@@ -585,9 +586,10 @@
   },
   "hyderabadToofans": {
     "path": "/portfolio/hyderabad-toofans",
-    "title": "Hyderabad Toofans | Resolute Group Portfolio",
-    "description": "Hyderabad Toofans compete in the Hockey India League and won bronze in 2025–26. A Resolute Sports team, part of Resolute Group.",
-    "robots": "index, follow, max-image-preview:large, max-snippet:-1",
+    "title": "Hyderabad Toofans | Hyderabad Toofans Compete in the Hockey India League",
+    "description": "Hyderabad Toofans is a Hockey India League franchise owned by Resolute Sports under Resolute Corp, developing homegrown hockey talent in India.",
+    "keywords": "Hyderabad Toofans Hockey India League, Resolute Sports Hyderabad Toofans, Hockey India League Hyderabad team, Resolute Sports hockey franchise",
+    "robots": "index,follow",
     "ogType": "website",
     "image": "https://www.resolutecorp.in/assets/img/banner-1-share.jpg",
     "imageAlt": "Resolute Group: Fuelling innovation. Empowering tomorrow.",
@@ -598,8 +600,8 @@
           "@type": "WebPage",
           "@id": "https://www.resolutecorp.in/portfolio/hyderabad-toofans#webpage",
           "url": "https://www.resolutecorp.in/portfolio/hyderabad-toofans",
-          "name": "Hyderabad Toofans | Resolute Group Portfolio",
-          "description": "Hyderabad Toofans compete in the Hockey India League and won bronze in 2025–26. A Resolute Sports team, part of Resolute Group.",
+          "name": "Hyderabad Toofans | Hyderabad Toofans Compete in the Hockey India League",
+          "description": "Hyderabad Toofans is a Hockey India League franchise owned by Resolute Sports under Resolute Corp, developing homegrown hockey talent in India.",
           "inLanguage": "en-IN",
           "isPartOf": {
             "@id": "https://www.resolutecorp.in/#website"
