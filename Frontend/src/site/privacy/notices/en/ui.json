@@ -1,0 +1,12 @@
+{
+  "language": "Language",
+  "gateTitle": "Before you continue",
+  "gateIntro": "Please read our privacy notice and tick both boxes below to continue.",
+  "readFull": "Read the full privacy notice",
+  "hideFull": "Hide the full privacy notice",
+  "openPage": "Open the privacy notice in a new tab",
+  "continue": "I agree, continue",
+  "required": "Please tick both boxes to continue.",
+  "consentGiven": "You have agreed to our privacy notice.",
+  "translationNote": "This is a translation of the English privacy notice. In case of any difference, the English version prevails."
+}
