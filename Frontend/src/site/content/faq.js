@@ -23,11 +23,11 @@ const html = `
       <div data-faq>
         <div class="faq-item is-open" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="true">How does Resolute Corp operate?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>Resolute Corp is a diversified investment and venture-building group. It invests in and builds businesses across real estate, fashion and sports, combining financial discipline, industry expertise and hands-on operational leadership to scale brands in India and international markets.</p></div></div>
+          <div class="faq-item__answer"><div><p>Resolute Corp is a diversified investment and venture-building group. It invests in and builds businesses across fashion and sports, combining financial discipline, industry expertise and hands-on operational leadership to scale brands in India and international markets.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">Where does Resolute Corp operate and invest?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>Resolute Corp was founded in Ahmedabad, India. Its ventures include ShareSquare in Dubai, sports franchises across India and lifestyle brands that reach global markets. This cross-border presence lets the Group pursue opportunities in both mature and developing economies.</p></div></div>
+          <div class="faq-item__answer"><div><p>Resolute Corp was founded in Ahmedabad, India. Its ventures include sports franchises across India and lifestyle brands that reach global markets. This reach lets the Group pursue opportunities in both mature and developing economies.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">Who leads Resolute Corp?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
@@ -35,19 +35,19 @@ const html = `
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">How is Resolute Corp involved in hockey and volleyball?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>Through Resolute Sports, Resolute Corp owns and manages two professional teams: Delhi Toofans in the Prime Volleyball League and Hyderabad Toofans in the Hockey India League. These investments support its aim to promote sports culture, strengthen grassroots development and nurture athletic talent across India. Delhi Toofans have been award winners in every season since their 2024 debut.</p></div></div>
+          <div class="faq-item__answer"><div><p>Through Resolute Sports, Resolute Corp owns and manages three professional teams: Delhi Toofans in the Prime Volleyball League, and the Hyderabad Toofans men’s and women’s teams in the Hockey India League. These investments support its aim to promote sports culture, strengthen grassroots development and nurture athletic talent across India. Delhi Toofans have been award winners in every season since their 2024 debut.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">What distinguishes Resolute Corp’s portfolio?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>Resolute Corp invests in high-growth, high-engagement sectors (sports, lifestyle and real estate), which offers the potential for both financial returns and strong brand visibility.</p></div></div>
+          <div class="faq-item__answer"><div><p>Resolute Corp invests in high-growth, high-engagement sectors (sports and lifestyle), which offers the potential for both financial returns and strong brand visibility.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">How has Hair Drama Co. grown under Priyanka Sanghi’s leadership?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
           <div class="faq-item__answer"><div><p>Hair Drama Co. has broadened its product range and entered international markets through influencer marketing, global trend forecasting and omnichannel retail, positioning itself as a premium lifestyle accessory brand.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
-          <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">What is ShareSquare?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>ShareSquare is a Dubai-based fractional real estate investment platform for premium UAE properties. Investors can own shares in properties, diversify their portfolios and participate in potential appreciation and rental income. Returns are not guaranteed.</p></div></div>
+          <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">What is Hyderabad Toofans (Women’s)?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
+          <div class="faq-item__answer"><div><p>Hyderabad Toofans (Women’s) is the women’s team of the Hyderabad Toofans franchise in the Hockey India League. Resolute Sports acquired the Shrachi Bengal Tigers women’s franchise in 2026, and the team now competes under the Hyderabad Toofans name alongside the men’s team.</p></div></div>
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">Does Resolute Corp seek strategic partnerships?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
@@ -55,7 +55,7 @@ const html = `
         </div>
         <div class="faq-item" data-faq-item>
           <h3><button class="faq-item__question" type="button" data-faq-trigger aria-expanded="false">What is Resolute Corp’s long-term investment philosophy?<span class="faq-item__toggle" aria-hidden="true"></span></button></h3>
-          <div class="faq-item__answer"><div><p>Resolute Corp’s philosophy is rooted in strategic diversification, innovation-driven growth and responsible investing. Whether developing premium urban spaces, building sports franchises or scaling fashion brands, it focuses on creating financial value while fostering community development, sustainability and brand equity across its sectors.</p></div></div>
+          <div class="faq-item__answer"><div><p>Resolute Corp’s philosophy is rooted in strategic diversification, innovation-driven growth and responsible investing. Whether building sports franchises or scaling fashion brands, it focuses on creating financial value while fostering community development, sustainability and brand equity across its sectors.</p></div></div>
         </div>
       </div>
     </div>

@@ -2,7 +2,7 @@
   "home": {
     "path": "/",
     "title": "Distinguished Investment Firm in India | Global Investment Firm | Resolutecorp",
-    "description": "Resolute Group drives financial growth across sectors like Cement, Real Estate, Fashion, and Sports with innovative strategies and risk diversification.",
+    "description": "Resolute Group drives financial growth across sectors like Cement, Fashion, and Sports with innovative strategies and risk diversification.",
     "keywords": "Distinguished investment firm, distinguished investment firm in India, global investment firm, investment management, financial services",
     "robots": "index,follow",
     "ogType": "website",
@@ -28,7 +28,7 @@
             "height": 200
           },
           "image": "/assets/img/banner-1-share.jpg",
-          "description": "Resolute Corp is a diversified investment and venture-building group creating sustainable value across real estate, fashion and sports.",
+          "description": "Resolute Corp is a diversified investment and venture-building group creating sustainable value across fashion and sports.",
           "slogan": "Progress is vitality",
           "email": "contact@resolutecorp.in",
           "telephone": "+91-6353106274",
@@ -48,12 +48,10 @@
             "longitude": 72.4992223
           },
           "areaServed": [
-            "IN",
-            "AE"
+            "IN"
           ],
           "knowsAbout": [
             "Investment management",
-            "Real estate",
             "Fashion and lifestyle brands",
             "Sports franchises"
           ],
@@ -74,26 +72,12 @@
           ],
           "subOrganization": [
             {
-              "@id": "https://www.resolutecorp.in/#sharesquare"
-            },
-            {
               "@id": "https://www.resolutecorp.in/#hair-drama-co"
             },
             {
               "@id": "https://www.resolutecorp.in/#resolute-sports"
             }
           ]
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://www.resolutecorp.in/#sharesquare",
-          "name": "ShareSquare",
-          "url": "https://sharesquare.ae/",
-          "description": "A fractional real estate investment platform for premium properties in the UAE.",
-          "areaServed": "AE",
-          "parentOrganization": {
-            "@id": "https://www.resolutecorp.in/#organization"
-          }
         },
         {
           "@type": "Organization",
@@ -114,7 +98,7 @@
           "@type": "Organization",
           "@id": "https://www.resolutecorp.in/#resolute-sports",
           "name": "Resolute Sports Private Limited",
-          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises.",
+          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises, including the Hyderabad Toofans men’s and women’s hockey teams.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#organization"
           },
@@ -124,6 +108,9 @@
             },
             {
               "@id": "https://www.resolutecorp.in/#hyderabad-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
             }
           ]
         },
@@ -141,10 +128,21 @@
         {
           "@type": "SportsTeam",
           "@id": "https://www.resolutecorp.in/#hyderabad-toofans",
-          "name": "Hyderabad Toofans",
+          "name": "Hyderabad Toofans (Men’s)",
           "sport": "Hockey",
           "url": "https://hyderabadtoofans.net/",
-          "description": "Hockey India League franchise owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
+          "description": "Hockey India League men’s team owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
+          "parentOrganization": {
+            "@id": "https://www.resolutecorp.in/#resolute-sports"
+          }
+        },
+        {
+          "@type": "SportsTeam",
+          "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens",
+          "name": "Hyderabad Toofans (Women’s)",
+          "sport": "Hockey",
+          "url": "https://hyderabadtoofans.net/",
+          "description": "Hockey India League women’s team owned by Resolute Sports; acquired in 2026 as the former Shrachi Bengal Tigers women’s franchise.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#resolute-sports"
           }
@@ -164,7 +162,7 @@
           "@id": "https://www.resolutecorp.in/#webpage",
           "url": "https://www.resolutecorp.in/",
           "name": "Distinguished Investment Firm in India | Global Investment Firm | Resolutecorp",
-          "description": "Resolute Group drives financial growth across sectors like Cement, Real Estate, Fashion, and Sports with innovative strategies and risk diversification.",
+          "description": "Resolute Group drives financial growth across sectors like Cement, Fashion, and Sports with innovative strategies and risk diversification.",
           "inLanguage": "en-IN",
           "isPartOf": {
             "@id": "https://www.resolutecorp.in/#website"
@@ -176,6 +174,16 @@
             "@type": "ImageObject",
             "url": "/assets/img/banner-1-share.jpg"
           }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.resolutecorp.in/blog#blog",
+          "url": "https://www.resolutecorp.in/blog",
+          "name": "Perspectives on investing, markets and growth",
+          "publisher": {
+            "@id": "https://www.resolutecorp.in/#organization"
+          },
+          "inLanguage": "en-IN"
         },
         {
           "@type": "Blog",
@@ -243,7 +251,7 @@
   "portfolio": {
     "path": "/portfolio",
     "title": "Resolutecorp | Investment Management and Financial Services",
-    "description": "Explore Resolute Group's diverse portfolios, including Sanghi Industries, ShareSquare, Hair Drama Co., and the dynamic sports teams – driving innovation and growth across sectors!",
+    "description": "Explore Resolute Group's diverse portfolios, including Sanghi Industries, Hair Drama Co., and the dynamic sports teams – driving innovation and growth across sectors!",
     "keywords": "Investment Management and Financial Services, investment firm, distinguished investment firm in India, global investment firm, investment management",
     "robots": "index,follow",
     "ogType": "website",
@@ -257,7 +265,7 @@
           "@id": "https://www.resolutecorp.in/portfolio#webpage",
           "url": "https://www.resolutecorp.in/portfolio",
           "name": "Resolutecorp | Investment Management and Financial Services",
-          "description": "Explore Resolute Group's diverse portfolios, including Sanghi Industries, ShareSquare, Hair Drama Co., and the dynamic sports teams – driving innovation and growth across sectors!",
+          "description": "Explore Resolute Group's diverse portfolios, including Sanghi Industries, Hair Drama Co., and the dynamic sports teams – driving innovation and growth across sectors!",
           "inLanguage": "en-IN",
           "isPartOf": {
             "@id": "https://www.resolutecorp.in/#website"
@@ -289,17 +297,6 @@
         },
         {
           "@type": "Organization",
-          "@id": "https://www.resolutecorp.in/#sharesquare",
-          "name": "ShareSquare",
-          "url": "https://sharesquare.ae/",
-          "description": "A fractional real estate investment platform for premium properties in the UAE.",
-          "areaServed": "AE",
-          "parentOrganization": {
-            "@id": "https://www.resolutecorp.in/#organization"
-          }
-        },
-        {
-          "@type": "Organization",
           "@id": "https://www.resolutecorp.in/#hair-drama-co",
           "name": "Hair Drama Co.",
           "alternateName": "Hair Drama Company",
@@ -317,7 +314,7 @@
           "@type": "Organization",
           "@id": "https://www.resolutecorp.in/#resolute-sports",
           "name": "Resolute Sports Private Limited",
-          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises.",
+          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises, including the Hyderabad Toofans men’s and women’s hockey teams.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#organization"
           },
@@ -327,6 +324,9 @@
             },
             {
               "@id": "https://www.resolutecorp.in/#hyderabad-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
             }
           ]
         },
@@ -344,81 +344,23 @@
         {
           "@type": "SportsTeam",
           "@id": "https://www.resolutecorp.in/#hyderabad-toofans",
-          "name": "Hyderabad Toofans",
+          "name": "Hyderabad Toofans (Men’s)",
           "sport": "Hockey",
           "url": "https://hyderabadtoofans.net/",
-          "description": "Hockey India League franchise owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
+          "description": "Hockey India League men’s team owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#resolute-sports"
           }
-        }
-      ]
-    }
-  },
-  "sharesquare": {
-    "path": "/portfolio/sharesquare",
-    "title": "ShareSquare | Resolute Group Portfolio",
-    "description": "ShareSquare is a fractional real estate investment platform for premium properties in the UAE, a Resolute Group venture. Seamless, transparent and secure.",
-    "robots": "index, follow, max-image-preview:large, max-snippet:-1",
-    "ogType": "website",
-    "image": "https://www.resolutecorp.in/assets/img/banner-1-share.jpg",
-    "imageAlt": "Resolute Group: Fuelling innovation. Empowering tomorrow.",
-    "jsonLd": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "@id": "https://www.resolutecorp.in/portfolio/sharesquare#webpage",
-          "url": "https://www.resolutecorp.in/portfolio/sharesquare",
-          "name": "ShareSquare | Resolute Group Portfolio",
-          "description": "ShareSquare is a fractional real estate investment platform for premium properties in the UAE, a Resolute Group venture. Seamless, transparent and secure.",
-          "inLanguage": "en-IN",
-          "isPartOf": {
-            "@id": "https://www.resolutecorp.in/#website"
-          },
-          "about": {
-            "@id": "https://www.resolutecorp.in/#organization"
-          },
-          "breadcrumb": {
-            "@id": "https://www.resolutecorp.in/portfolio/sharesquare#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://www.resolutecorp.in/#sharesquare"
-          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.resolutecorp.in/portfolio/sharesquare#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.resolutecorp.in/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portfolio",
-              "item": "https://www.resolutecorp.in/portfolio"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "ShareSquare",
-              "item": "https://www.resolutecorp.in/portfolio/sharesquare"
-            }
-          ]
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://www.resolutecorp.in/#sharesquare",
-          "name": "ShareSquare",
-          "url": "https://sharesquare.ae/",
-          "description": "A fractional real estate investment platform for premium properties in the UAE.",
-          "areaServed": "AE",
+          "@type": "SportsTeam",
+          "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens",
+          "name": "Hyderabad Toofans (Women’s)",
+          "sport": "Hockey",
+          "url": "https://hyderabadtoofans.net/",
+          "description": "Hockey India League women’s team owned by Resolute Sports; acquired in 2026 as the former Shrachi Bengal Tigers women’s franchise.",
           "parentOrganization": {
-            "@id": "https://www.resolutecorp.in/#organization"
+            "@id": "https://www.resolutecorp.in/#resolute-sports"
           }
         }
       ]
@@ -568,7 +510,7 @@
           "@type": "Organization",
           "@id": "https://www.resolutecorp.in/#resolute-sports",
           "name": "Resolute Sports Private Limited",
-          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises.",
+          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises, including the Hyderabad Toofans men’s and women’s hockey teams.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#organization"
           },
@@ -578,6 +520,9 @@
             },
             {
               "@id": "https://www.resolutecorp.in/#hyderabad-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
             }
           ]
         }
@@ -635,7 +580,7 @@
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Hyderabad Toofans",
+              "name": "Hyderabad Toofans (Men’s)",
               "item": "https://www.resolutecorp.in/portfolio/hyderabad-toofans"
             }
           ]
@@ -643,10 +588,10 @@
         {
           "@type": "SportsTeam",
           "@id": "https://www.resolutecorp.in/#hyderabad-toofans",
-          "name": "Hyderabad Toofans",
+          "name": "Hyderabad Toofans (Men’s)",
           "sport": "Hockey",
           "url": "https://hyderabadtoofans.net/",
-          "description": "Hockey India League franchise owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
+          "description": "Hockey India League men’s team owned by Resolute Sports; bronze medallists in Hockey India League 2025–26.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#resolute-sports"
           }
@@ -655,7 +600,7 @@
           "@type": "Organization",
           "@id": "https://www.resolutecorp.in/#resolute-sports",
           "name": "Resolute Sports Private Limited",
-          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises.",
+          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises, including the Hyderabad Toofans men’s and women’s hockey teams.",
           "parentOrganization": {
             "@id": "https://www.resolutecorp.in/#organization"
           },
@@ -665,6 +610,98 @@
             },
             {
               "@id": "https://www.resolutecorp.in/#hyderabad-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hyderabadToofansWomens": {
+    "path": "/portfolio/hyderabad-toofans-womens",
+    "title": "Hyderabad Toofans (Women’s) | Resolute Group Portfolio",
+    "description": "Hyderabad Toofans (Women’s), acquired by Resolute Sports in 2026, compete in the Hockey India League. A team of Resolute Group.",
+    "robots": "index,follow",
+    "ogType": "website",
+    "image": "https://www.resolutecorp.in/assets/img/banner-1-share.jpg",
+    "imageAlt": "Resolute Group: Fuelling innovation. Empowering tomorrow.",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.resolutecorp.in/portfolio/hyderabad-toofans-womens#webpage",
+          "url": "https://www.resolutecorp.in/portfolio/hyderabad-toofans-womens",
+          "name": "Hyderabad Toofans (Women’s) | Resolute Group Portfolio",
+          "description": "Hyderabad Toofans (Women’s), acquired by Resolute Sports in 2026, compete in the Hockey India League. A team of Resolute Group.",
+          "inLanguage": "en-IN",
+          "isPartOf": {
+            "@id": "https://www.resolutecorp.in/#website"
+          },
+          "about": {
+            "@id": "https://www.resolutecorp.in/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://www.resolutecorp.in/portfolio/hyderabad-toofans-womens#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.resolutecorp.in/portfolio/hyderabad-toofans-womens#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.resolutecorp.in/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Portfolio",
+              "item": "https://www.resolutecorp.in/portfolio"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad Toofans (Women’s)",
+              "item": "https://www.resolutecorp.in/portfolio/hyderabad-toofans-womens"
+            }
+          ]
+        },
+        {
+          "@type": "SportsTeam",
+          "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens",
+          "name": "Hyderabad Toofans (Women’s)",
+          "sport": "Hockey",
+          "url": "https://hyderabadtoofans.net/",
+          "description": "Hockey India League women’s team owned by Resolute Sports; acquired in 2026 as the former Shrachi Bengal Tigers women’s franchise.",
+          "parentOrganization": {
+            "@id": "https://www.resolutecorp.in/#resolute-sports"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.resolutecorp.in/#resolute-sports",
+          "name": "Resolute Sports Private Limited",
+          "description": "Owner of the Delhi Toofans and Hyderabad Toofans franchises, including the Hyderabad Toofans men’s and women’s hockey teams.",
+          "parentOrganization": {
+            "@id": "https://www.resolutecorp.in/#organization"
+          },
+          "subOrganization": [
+            {
+              "@id": "https://www.resolutecorp.in/#delhi-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans"
+            },
+            {
+              "@id": "https://www.resolutecorp.in/#hyderabad-toofans-womens"
             }
           ]
         }
@@ -763,14 +800,6 @@
           "jobTitle": "Chief Investment Officer",
           "worksFor": {
             "@id": "https://www.resolutecorp.in/#organization"
-          }
-        },
-        {
-          "@type": "Person",
-          "name": "Muath Abdel Jalil",
-          "jobTitle": "CEO, ShareSquare",
-          "worksFor": {
-            "@id": "https://www.resolutecorp.in/#sharesquare"
           }
         },
         {
@@ -1079,7 +1108,7 @@
               "name": "How does Resolute Corp operate?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Resolute Corp is a diversified investment and venture-building group. It invests in and builds businesses across real estate, fashion and sports, combining financial discipline, industry expertise and hands-on operational leadership to scale brands in India and international markets."
+                "text": "Resolute Corp is a diversified investment and venture-building group. It invests in and builds businesses across fashion and sports, combining financial discipline, industry expertise and hands-on operational leadership to scale brands in India and international markets."
               }
             },
             {
@@ -1087,7 +1116,7 @@
               "name": "Where does Resolute Corp operate and invest?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Resolute Corp was founded in Ahmedabad, India. Its ventures include ShareSquare in Dubai, sports franchises across India and lifestyle brands that reach global markets. This cross-border presence lets the Group pursue opportunities in both mature and developing economies."
+                "text": "Resolute Corp was founded in Ahmedabad, India. Its ventures include sports franchises across India and lifestyle brands that reach global markets. This reach lets the Group pursue opportunities in both mature and developing economies."
               }
             },
             {
@@ -1103,7 +1132,7 @@
               "name": "How is Resolute Corp involved in hockey and volleyball?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Through Resolute Sports, Resolute Corp owns and manages two professional teams: Delhi Toofans in the Prime Volleyball League and Hyderabad Toofans in the Hockey India League. These investments support its aim to promote sports culture, strengthen grassroots development and nurture athletic talent across India. Delhi Toofans have been award winners in every season since their 2024 debut."
+                "text": "Through Resolute Sports, Resolute Corp owns and manages three professional teams: Delhi Toofans in the Prime Volleyball League, and the Hyderabad Toofans men’s and women’s teams in the Hockey India League. These investments support its aim to promote sports culture, strengthen grassroots development and nurture athletic talent across India. Delhi Toofans have been award winners in every season since their 2024 debut."
               }
             },
             {
@@ -1111,7 +1140,7 @@
               "name": "What distinguishes Resolute Corp’s portfolio?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Resolute Corp invests in high-growth, high-engagement sectors (sports, lifestyle and real estate), which offers the potential for both financial returns and strong brand visibility."
+                "text": "Resolute Corp invests in high-growth, high-engagement sectors (sports and lifestyle), which offers the potential for both financial returns and strong brand visibility."
               }
             },
             {
@@ -1124,10 +1153,10 @@
             },
             {
               "@type": "Question",
-              "name": "What is ShareSquare?",
+              "name": "What is Hyderabad Toofans (Women’s)?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "ShareSquare is a Dubai-based fractional real estate investment platform for premium UAE properties. Investors can own shares in properties, diversify their portfolios and participate in potential appreciation and rental income. Returns are not guaranteed."
+                "text": "Hyderabad Toofans (Women’s) is the women’s team of the Hyderabad Toofans franchise in the Hockey India League. Resolute Sports acquired the Shrachi Bengal Tigers women’s franchise in 2026, and the team now competes under the Hyderabad Toofans name alongside the men’s team."
               }
             },
             {
@@ -1143,7 +1172,7 @@
               "name": "What is Resolute Corp’s long-term investment philosophy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Resolute Corp’s philosophy is rooted in strategic diversification, innovation-driven growth and responsible investing. Whether developing premium urban spaces, building sports franchises or scaling fashion brands, it focuses on creating financial value while fostering community development, sustainability and brand equity across its sectors."
+                "text": "Resolute Corp’s philosophy is rooted in strategic diversification, innovation-driven growth and responsible investing. Whether building sports franchises or scaling fashion brands, it focuses on creating financial value while fostering community development, sustainability and brand equity across its sectors."
               }
             }
           ]

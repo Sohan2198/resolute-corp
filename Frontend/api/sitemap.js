@@ -17,10 +17,10 @@ const PAGES = [
   ['/pitch', '2026-11-04', 'monthly', '0.7'],
   ['/faq', '2026-11-04', 'monthly', '0.6'],
   ['/privacy-policy', '2026-11-04', 'yearly', '0.3'],
-  ['/portfolio/sharesquare', '2026-11-04', 'monthly', '0.7'],
   ['/portfolio/hair-drama-co', '2026-11-04', 'monthly', '0.7'],
   ['/portfolio/delhi-toofans', '2026-11-04', 'monthly', '0.7'],
   ['/portfolio/hyderabad-toofans', '2026-11-04', 'monthly', '0.7'],
+  ['/portfolio/hyderabad-toofans-womens', '2026-12-17', 'monthly', '0.7'],
   ['/blog', null, 'weekly', '0.8'], // last changed = newest post
   ['/press-releases', '2026-11-04', 'monthly', '0.6'],
   ['/events-highlights', '2026-11-04', 'monthly', '0.5'],

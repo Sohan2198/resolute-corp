@@ -45,10 +45,10 @@ function App() {
               <Route index element={page('home')} />
               <Route path="about" element={page('about')} />
               <Route path="portfolio" element={page('portfolio')} />
-              <Route path="portfolio/sharesquare" element={page('sharesquare')} />
               <Route path="portfolio/hair-drama-co" element={page('hairDramaCo')} />
               <Route path="portfolio/delhi-toofans" element={page('delhiToofans')} />
               <Route path="portfolio/hyderabad-toofans" element={page('hyderabadToofans')} />
+              <Route path="portfolio/hyderabad-toofans-womens" element={page('hyderabadToofansWomens')} />
               <Route path="leadership" element={page('leadership')} />
               <Route path="media" element={page('media')} />
               <Route path="press-releases" element={page('pressReleases')} />

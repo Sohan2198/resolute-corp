@@ -1,6 +1,7 @@
 {
   "trailingSlash": false,
   "redirects": [
+    { "source": "/portfolio/sharesquare", "destination": "/portfolio", "statusCode": 301 },
     { "source": "/10-reasons-to-invest-in-off-plan-properties-in-dubai", "destination": "/blog/10-reasons-to-invest-in-off-plan-properties-in-dubai", "statusCode": 301 },
     { "source": "/3-guardrails-of-investing-essential-tips-for-long-term-success", "destination": "/blog/3-guardrails-of-investing-essential-tips-for-long-term-success", "statusCode": 301 },
     { "source": "/3-new-ways-to-invest-in-dubai-properties", "destination": "/blog/3-new-ways-to-invest-in-dubai-properties", "statusCode": 301 },
@@ -108,10 +109,10 @@
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/about", "destination": "/seo-pages/about.html" },
     { "source": "/portfolio", "destination": "/seo-pages/portfolio.html" },
-    { "source": "/portfolio/sharesquare", "destination": "/seo-pages/portfolio/sharesquare.html" },
     { "source": "/portfolio/hair-drama-co", "destination": "/seo-pages/portfolio/hair-drama-co.html" },
     { "source": "/portfolio/delhi-toofans", "destination": "/seo-pages/portfolio/delhi-toofans.html" },
     { "source": "/portfolio/hyderabad-toofans", "destination": "/seo-pages/portfolio/hyderabad-toofans.html" },
+    { "source": "/portfolio/hyderabad-toofans-womens", "destination": "/seo-pages/portfolio/hyderabad-toofans-womens.html" },
     { "source": "/leadership", "destination": "/seo-pages/leadership.html" },
     { "source": "/media", "destination": "/seo-pages/media.html" },
     { "source": "/scheme-of-arrangement", "destination": "/seo-pages/scheme-of-arrangement.html" },
