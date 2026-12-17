@@ -1,0 +1,225 @@
+{
+  "title": "Careers Page Privacy Notice",
+  "company": "Resolute Corp Bharat Private Limited",
+  "applicableTo": "Applicable to: RCBPL Website",
+  "effective": "Effective Date: 7 October 2026",
+  "intro": [
+    "Resolute Corp Bharat Private Limited (RCBPL) (“Resolute”, “we”, “us” or the “Company”) respects the privacy of individuals who submit their personal data through the Careers page on its website. This Privacy Notice explains how Resolute collects, uses and Processes your personal data when you apply for a job opportunity with the Company.",
+    "This Privacy Notice is issued pursuant to Section 5 of the Digital Personal Data Protection Act, 2023 (“DPDP Act”) read with Rule 3 of the Digital Personal Data Protection Rules, 2025 (“DPDP Rules”) and provides information regarding the personal data collected, the purpose for which it is processed, and the rights available to you as a Data Principal."
+  ],
+  "sections": [
+    {
+      "heading": "1. Categories of Personal Data We Collect",
+      "blocks": [
+        {
+          "p": "We may Process the following types of your personal data in connection with your job application:"
+        },
+        {
+          "table": {
+            "head": [
+              "Category",
+              "Data Elements"
+            ],
+            "rows": [
+              [
+                "Personal Identification Details",
+                "First Name, Middle Name, Last Name, Gender, Date of Birth"
+              ],
+              [
+                "Contact Details",
+                "Mobile Phone Number, Email Address"
+              ],
+              [
+                "Employment and Experience Details",
+                "Total Years and Months of Experience, Experience Details, Current Location, Preferred Location, Available to Join"
+              ],
+              [
+                "Compensation Details",
+                "Current Salary, Expected Salary"
+              ],
+              [
+                "Education Details",
+                "Educational qualifications and related information"
+              ],
+              [
+                "Skills and Professional Information",
+                "Skills, employment history, roles and responsibilities and other professional information provided in the application"
+              ],
+              [
+                "Supporting Documents",
+                "Resume, CV and other documents uploaded through the “Additional Documents” section"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "2. Purposes of Processing",
+      "blocks": [
+        {
+          "p": "We will Process your personal data for the following business, legitimate and lawful purposes:"
+        },
+        {
+          "table": {
+            "head": [
+              "Purpose",
+              "Details"
+            ],
+            "rows": [
+              [
+                "Recruitment and Candidate Evaluation",
+                "Reviewing and evaluating your job application, qualifications, skills, experience and suitability for the position applied for"
+              ],
+              [
+                "Candidate Communication",
+                "Communicating with you regarding your application, interview process, assessments, clarifications and other recruitment related matters"
+              ],
+              [
+                "Recruitment Administration",
+                "Managing and maintaining records of job applications, candidate information and recruitment activities"
+              ],
+              [
+                "Compensation and Availability Assessment",
+                "Evaluating current salary, expected salary and availability to join for recruitment and offer related decisions"
+              ],
+              [
+                "Background Verification and Pre-employment Activities",
+                "In accordance with Section 7(i) of the DPDP Act, RCBPL may Process relevant personal data for purposes related to employment, including conducting background verification and pre-employment checks to verify the credentials and suitability of candidates, safeguard the Company against potential loss or liability and maintain a secure and trustworthy workplace. For this purpose, relevant personal data may be shared with authorised background verification service providers acting on behalf of RCBPL"
+              ],
+              [
+                "Future Employment Opportunities",
+                "Considering your profile for other suitable employment opportunities within the Company, where permitted and appropriately communicated"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "3. Data Sharing",
+      "blocks": [
+        {
+          "p": "We may disclose and transfer your personal data to the following entities for the following purposes:"
+        },
+        {
+          "table": {
+            "head": [
+              "Recipient",
+              "Purpose"
+            ],
+            "rows": [
+              [
+                "Recruitment Service Providers / Technology Platforms",
+                "Supporting job application management, recruitment administration, assessments or related activities, where applicable"
+              ],
+              [
+                "Background Verification Service Providers",
+                "Conducting background verification and pre-employment checks for candidate verification, employment related due diligence and safeguarding RCBPL against potential loss or liability"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "4. Your Rights",
+      "blocks": [
+        {
+          "p": "Under the DPDPA, you have the right to:"
+        },
+        {
+          "list": [
+            "Access, update and review your personal data.",
+            "Correct inaccuracies in your personal data.",
+            "Request erasure of your personal data.",
+            "Nominate another individual to exercise your rights in case of your incapacity.",
+            "Raise grievances."
+          ]
+        },
+        {
+          "p": "To exercise your rights, please contact us at grievance@resolutecorp.in"
+        }
+      ]
+    },
+    {
+      "heading": "5. Consent Withdrawal",
+      "blocks": [
+        {
+          "p": "You may withdraw your consent at any time by contacting us directly at grievance@resolutecorp.in"
+        },
+        {
+          "p": "Withdrawal of consent shall be as easy as giving consent and shall not affect the lawfulness of Processing carried out prior to such withdrawal. Upon withdrawal, RCBPL shall cease Processing your personal data for the relevant purposes, unless such Processing is required or permitted under applicable law."
+        }
+      ]
+    },
+    {
+      "heading": "6. Grievance Redressal",
+      "blocks": [
+        {
+          "p": "If you have concerns regarding how we Process your personal data, you may contact the following designated person to register your grievance:"
+        },
+        {
+          "p": "Name of Grievance Officer: Indira Mallavarpu"
+        },
+        {
+          "p": "Contact: grievance@resolutecorp.in"
+        },
+        {
+          "p": "If you are not satisfied with the resolution of your grievance, you may approach the Data Protection Board of India in accordance with applicable law."
+        }
+      ]
+    },
+    {
+      "heading": "7. Your Obligations as a Data Principal",
+      "blocks": [
+        {
+          "p": "You are requested to provide accurate and authentic information while exercising your rights under applicable data protection law. You are also expected not to impersonate another individual or raise false, frivolous or misleading grievances. Misuse of these rights may attract penalties prescribed under the DPDPA."
+        }
+      ]
+    },
+    {
+      "heading": "8. Consent Affirmation",
+      "blocks": [
+        {
+          "p": "By providing your consent by ticking the checkbox, you acknowledge and agree to the following:"
+        },
+        {
+          "p": "(a) That you have read and understood this Privacy Notice and consent to the Processing of your personal data for the purposes described herein"
+        },
+        {
+          "p": "(b) That you provide your consent voluntarily, without any coercion or influence from RCBPL or any other person"
+        },
+        {
+          "p": "(c) That you will provide accurate, complete and updated personal data for the purposes described in this Privacy Notice"
+        },
+        {
+          "p": "(d) That RCBPL may Process your personal data without your consent where such Processing is permitted or required under applicable law"
+        },
+        {
+          "p": "(e) That you confirm you are above 18 years of age and legally competent to provide consent for the Processing of your personal data"
+        },
+        {
+          "p": "(f) That you may withdraw your consent at any time by contacting us at grievance@resolutecorp.in, without affecting the lawfulness of Processing carried out before such withdrawal"
+        },
+        {
+          "p": "Language Access: You may request this consent statement and Privacy Notice in English or any of the 22 languages specified in the Eighth Schedule to the Constitution of India, as applicable."
+        }
+      ]
+    }
+  ],
+  "consent": {
+    "heading": "Consent",
+    "subheading": "Business Purpose",
+    "checkboxes": [
+      "I hereby consent to Resolute Corp Bharat Private Limited (RCBPL) Processing my personal information for recruitment, evaluation and communication in relation to my job application, as described in the Privacy Notice.",
+      "I confirm that I am above 18 years of age and legally competent to provide this consent."
+    ],
+    "languageAccess": "Language Access: You may request this consent statement and Privacy Notice in English or any of the 22 languages specified in the Eighth Schedule to the Constitution of India, as applicable.",
+    "withdrawalHeading": "Consent Withdrawal",
+    "withdrawal": [
+      "You may withdraw your consent at any time by contacting us at grievance@resolutecorp.in",
+      "Withdrawal of consent shall be as easy as giving consent and shall not affect the lawfulness of Processing carried out prior to such withdrawal. Upon withdrawal, RCBPL shall cease Processing your personal information for the relevant purposes, unless such Processing is required or permitted under applicable law."
+    ]
+  }
+}

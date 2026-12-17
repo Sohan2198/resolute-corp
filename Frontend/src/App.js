@@ -12,6 +12,7 @@ import DesignPage from './site/DesignPage';
 import BlogList from './site/pages/BlogList';
 import BlogPost from './site/pages/BlogPost';
 import NotFound from './site/pages/NotFound';
+import PrivacyNoticePage from './site/pages/PrivacyNoticePage';
 
 // Admin Components: downloaded only when an admin page is opened (the blog editor is large),
 // so visitors to the website do not load them.
@@ -58,6 +59,7 @@ function App() {
               <Route path="pitch" element={page('pitch')} />
               <Route path="faq" element={page('faq')} />
               <Route path="privacy-policy" element={page('privacy')} />
+              <Route path="privacy-notice/:id" element={<PrivacyNoticePage />} />
               <Route path="blog" element={<BlogList />} />
               <Route path="blog/:slug" element={<BlogPost />} />
               <Route path="*" element={<NotFound />} />

@@ -24,6 +24,9 @@ const PAGES = [
   ['/blog', null, 'weekly', '0.8'], // last changed = newest post
   ['/press-releases', '2026-11-04', 'monthly', '0.6'],
   ['/events-highlights', '2026-11-04', 'monthly', '0.5'],
+  ['/privacy-notice/pitch-us', '2026-12-15', 'yearly', '0.3'],
+  ['/privacy-notice/careers', '2026-12-15', 'yearly', '0.3'],
+  ['/privacy-notice/fan-contest', '2026-12-15', 'yearly', '0.3'],
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));

@@ -124,6 +124,9 @@
     { "source": "/blog", "destination": "/seo-pages/blog.html" },
     { "source": "/resolutesports", "destination": "/seo-pages/resolutesports.html" },
     { "source": "/sponsorship-privacy-notice", "destination": "/seo-pages/sponsorship-privacy-notice.html" },
+    { "source": "/privacy-notice/pitch-us", "destination": "/seo-pages/privacy-notice/pitch-us.html" },
+    { "source": "/privacy-notice/careers", "destination": "/seo-pages/privacy-notice/careers.html" },
+    { "source": "/privacy-notice/fan-contest", "destination": "/seo-pages/privacy-notice/fan-contest.html" },
     { "source": "/blog/:slug", "destination": "/api/blog-page?slug=:slug" },
     {
       "source": "/((?!api/).*)",

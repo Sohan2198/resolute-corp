@@ -1279,5 +1279,23 @@
     "description": "Explore insights on investments and growth with Resolute Group's expert analyses and strategies for navigating dynamic markets and achieving sustainable success.",
     "keywords": "Investment blog, global investment firm, invest in global markets, investment firm, distinguished investment firm in India",
     "robots": "index,follow"
+  },
+  "privacyNoticePitchUs": {
+    "path": "/privacy-notice/pitch-us",
+    "title": "Pitch Us Privacy Notice | Resolute Corp",
+    "description": "How Resolute Corp Bharat Private Limited processes the personal data you share through the Pitch Us page, under the Digital Personal Data Protection Act, 2023. Available in English and 22 Indian languages.",
+    "robots": "index,follow"
+  },
+  "privacyNoticeCareers": {
+    "path": "/privacy-notice/careers",
+    "title": "Careers Privacy Notice | Resolute Corp",
+    "description": "How Resolute Corp Bharat Private Limited processes the personal data you share when you apply for a job, under the Digital Personal Data Protection Act, 2023. Available in English and 22 Indian languages.",
+    "robots": "index,follow"
+  },
+  "privacyNoticeFanContest": {
+    "path": "/privacy-notice/fan-contest",
+    "title": "Fan Contest Privacy Notice | Resolute Corp",
+    "description": "How Resolute Corp Bharat Private Limited processes the personal data you share when you take part in our campaigns, contests and fan engagement activities, under the Digital Personal Data Protection Act, 2023. Available in English and 22 Indian languages.",
+    "robots": "index,follow"
   }
 }
