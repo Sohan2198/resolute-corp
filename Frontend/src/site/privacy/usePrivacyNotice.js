@@ -11,7 +11,10 @@ export const NOTICES = { 'pitch-us': EN_PITCH_US, careers: EN_CAREERS, 'fan-cont
 const STORAGE_KEY = 'rg-privacy-lang';
 const isLanguage = (code) => Boolean(code && languageByCode(code));
 
-/** The visitor's language: ?lang= in the address, then their last choice, then their browser's language. */
+/**
+ * The visitor's language: ?lang= in the address, then the language they picked before, otherwise English.
+ * The browser's language is deliberately not used: the notice always opens in English unless the visitor chooses.
+ */
 function initialLanguage() {
   try {
     const fromUrl = new URLSearchParams(window.location.search).get('lang');
@@ -19,10 +22,7 @@ function initialLanguage() {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (isLanguage(saved)) return saved;
   } catch (error) { /* storage blocked: fall through */ }
-  const browser = (navigator.languages || [navigator.language || ''])
-    .map((tag) => String(tag).toLowerCase().split('-')[0])
-    .find((code) => code !== 'en' && isLanguage(code));
-  return browser || 'en';
+  return 'en';
 }
 
 /** The chosen language, shared by every notice on the page and remembered for the next visit. */
