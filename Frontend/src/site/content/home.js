@@ -34,7 +34,7 @@ const html = `
     <div class="hero__caption is-active" data-hero-caption>
       <span class="eyebrow">Resolute Group</span>
       <h1 class="hero__title" data-hero-title="Fuelling innovation. Empowering *tomorrow.*">Fuelling innovation. Empowering tomorrow.</h1>
-      <p class="hero__lead">Resolute Corp is a diversified investment and venture-building group, creating sustainable value across real estate, fashion and sports.</p>
+      <p class="hero__lead">Resolute Corp is a diversified investment and venture-building group, creating sustainable value across fashion and sports.</p>
       <div class="hero__actions">
         <a class="btn" href="/portfolio" data-magnetic>Explore our portfolio <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn--ghost" href="/about" data-magnetic>About Resolute</a>
@@ -50,7 +50,7 @@ const html = `
       </div>
     </div>
     <div class="hero__caption" data-hero-caption inert aria-hidden="true">
-      <span class="eyebrow">Real estate · Fashion · Sports</span>
+      <span class="eyebrow">Fashion · Sports</span>
       <p class="hero__title" data-hero-title="Diversified by design. Built for the *long* *term.*" role="heading" aria-level="2">Diversified by design. Built for the long term.</p>
       <p class="hero__lead">Our investments span assets and geographies, balancing sustainable growth with prudent risk management.</p>
       <div class="hero__actions">
@@ -90,9 +90,9 @@ const html = `
 <section class="stats" aria-label="Group at a glance">
   <div class="container">
     <div class="stats__grid">
-      <div class="stat" data-reveal><span class="stat__value" data-count="4">4</span><p class="stat__label">Group ventures</p><p class="stat__text">ShareSquare, Hair Drama Co., Delhi Toofans and Hyderabad Toofans.</p></div>
-      <div class="stat" data-reveal data-delay="1"><span class="stat__value" data-count="3">3</span><p class="stat__label">Sectors</p><p class="stat__text">Real estate, fashion and sports.</p></div>
-      <div class="stat" data-reveal data-delay="2"><span class="stat__value" data-count="2">2</span><p class="stat__label">Countries</p><p class="stat__text">India and the UAE: based in Ahmedabad, with a presence in Dubai.</p></div>
+      <div class="stat" data-reveal><span class="stat__value" data-count="4">4</span><p class="stat__label">Group ventures</p><p class="stat__text">Hair Drama Co., Delhi Toofans and Hyderabad Toofans (men’s and women’s).</p></div>
+      <div class="stat" data-reveal data-delay="1"><span class="stat__value" data-count="2">2</span><p class="stat__label">Sectors</p><p class="stat__text">Fashion and sports.</p></div>
+      <div class="stat" data-reveal data-delay="2"><span class="stat__value" data-count="3">3</span><p class="stat__label">Professional teams</p><p class="stat__text">Delhi Toofans and the Hyderabad Toofans men’s and women’s teams.</p></div>
       <div class="stat" data-reveal data-delay="3"><span class="stat__value" data-count="2">2</span><p class="stat__label">National leagues</p><p class="stat__text">Prime Volleyball League and Hockey India League.</p></div>
     </div>
   </div>
@@ -110,7 +110,7 @@ const html = `
       <div>
         <span class="eyebrow" data-reveal>About us</span>
         <h2 class="sr-only" id="about-title">About Resolute Group</h2>
-        <p class="about__statement" data-word-fill>A diversified investment group building and managing ventures across real estate, fashion and sports, in India and the UAE.</p>
+        <p class="about__statement" data-word-fill>A diversified investment group building and managing ventures across fashion and sports, in India.</p>
         <div class="about__body">
           <p data-reveal>Welcome to <b>Resolute Group</b>. We invest in, build and manage businesses across sectors and geographies, with a long-term view.</p>
           <p data-reveal>Under the leadership of <b>Alok Sanghi</b>, Managing Director, Resolute Group, we combine industry knowledge with disciplined investment strategy to drive sustainable financial growth.</p>
@@ -127,20 +127,20 @@ const html = `
     <span class="eyebrow" data-reveal>Portfolio</span>
     <h2 class="section-title" id="portfolio-title" data-reveal>Investments with impact</h2>
     <p class="section-lead" data-reveal>One group, four ventures. Select a venture to explore it.</p>
-    <div class="group-map" data-reveal aria-label="Group structure: Resolute Group with ShareSquare, Hair Drama Co. and Resolute Sports, which owns Delhi Toofans and Hyderabad Toofans">
+    <div class="group-map" data-reveal aria-label="Group structure: Resolute Group with Hair Drama Co. and Resolute Sports, which owns Delhi Toofans and the Hyderabad Toofans men’s and women’s teams">
       <svg viewBox="0 0 1100 420" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M550 90 V135 H183 V160"/>
-        <path d="M550 90 V160"/>
-        <path d="M550 90 V135 H917 V160"/>
-        <path d="M917 230 V270 H814 V310"/>
-        <path d="M917 230 V270 H1012 V310"/>
+        <path d="M550 90 V135 H275 V160"/>
+        <path d="M550 90 V135 H825 V160"/>
+        <path d="M825 230 V270 H638 V310"/>
+        <path d="M825 230 V310"/>
+        <path d="M825 230 V270 H1012 V310"/>
       </svg>
-      <div class="group-map__node group-map__node--root"><b>Resolute Group</b><span>Ahmedabad · Dubai</span></div>
-      <a class="group-map__node group-map__node--sharesquare" href="/portfolio/sharesquare" data-venture-link="sharesquare" aria-label="Explore ShareSquare"><b>ShareSquare</b><span>Real estate · UAE</span></a>
+      <div class="group-map__node group-map__node--root"><b>Resolute Group</b><span>Ahmedabad</span></div>
       <a class="group-map__node group-map__node--hdc" href="/portfolio/hair-drama-co" data-venture-link="hdc" aria-label="Explore Hair Drama Co."><b>Hair Drama Co.</b><span>Fashion · Lifestyle</span></a>
       <div class="group-map__node group-map__node--sports"><b>Resolute Sports</b><span>Sports</span></div>
       <a class="group-map__node group-map__node--delhi" href="/portfolio/delhi-toofans" data-venture-link="delhi" aria-label="Explore Delhi Toofans"><b>Delhi Toofans</b><span>Volleyball · PVL</span></a>
-      <a class="group-map__node group-map__node--hyderabad" href="/portfolio/hyderabad-toofans" data-venture-link="hyderabad" aria-label="Explore Hyderabad Toofans"><b>Hyderabad Toofans</b><span>Hockey · HIL</span></a>
+      <a class="group-map__node group-map__node--hyderabad" href="/portfolio/hyderabad-toofans" data-venture-link="hyderabad" aria-label="Explore Hyderabad Toofans (Men’s)"><b>Hyderabad Toofans</b><span>Men’s hockey</span></a>
+      <a class="group-map__node group-map__node--hyderabad-women" href="/portfolio/hyderabad-toofans-womens" data-venture-link="hyderabad-women" aria-label="Explore Hyderabad Toofans (Women’s)"><b>Hyderabad Toofans</b><span>Women’s hockey</span></a>
     </div>
     <div class="group-intro__cta" data-reveal><a class="btn btn--navy" href="/portfolio" data-magnetic>Explore all ventures <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
@@ -198,7 +198,7 @@ const html = `
     <a class="featured-story" href="https://www.aninews.in/news/sports/hockey/hyderabad-toofans-bag-bronze-medal-in-the-mens-hockey-india-league-2025-2620260126203001/" target="_blank" rel="noopener noreferrer" data-reveal>
       <div class="featured-story__media"><img src="/assets/img/hil_bronze.webp" alt="Hyderabad Toofans celebrating their Hockey India League bronze medal" width="1920" height="801" loading="lazy" decoding="async"></div>
       <div class="featured-story__body">
-        <span class="featured-story__meta">Latest · ANI News · <time datetime="2026-01-26">26 Jan 2026</time></span>
+        <span class="featured-story__meta">Featured · ANI News · <time datetime="2026-01-26">26 Jan 2026</time></span>
         <h3 class="featured-story__title">Hyderabad Toofans bag bronze medal in the men's Hockey India League 2025-26</h3>
         <p class="featured-story__text">Hyderabad Toofans clinched third place in the Men’s Hero Hockey India League, defeating HIL GC 4–3 in a high-scoring match at the Kalinga Hockey Stadium.</p>
         <span class="arrow-link">Read the full story <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>

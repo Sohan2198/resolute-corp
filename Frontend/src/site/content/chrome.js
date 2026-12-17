@@ -73,7 +73,7 @@ export const footer = `
     <div class="site-footer__grid">
       <div>
         <img class="site-footer__logo" src="/assets/img/logo-resolute-white.png" alt="Resolute" width="200" height="67" loading="lazy">
-        <p class="site-footer__about">Resolute Corp is a diversified investment and venture-building group creating sustainable value across real estate, fashion and sports. We back ambitious ventures and support them in building businesses that last.</p>
+        <p class="site-footer__about">Resolute Corp is a diversified investment and venture-building group creating sustainable value across fashion and sports. We back ambitious ventures and support them in building businesses that last.</p>
         <div class="social-links">
           <a href="https://www.linkedin.com/company/resolutecorp/" target="_blank" rel="me noopener noreferrer" aria-label="Resolute Corp on LinkedIn"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
           <a href="https://www.instagram.com/resolute.corp/" target="_blank" rel="me noopener noreferrer" aria-label="Resolute Corp on Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
@@ -98,10 +98,10 @@ export const footer = `
       <div>
         <p class="site-footer__heading"><a href="/portfolio">Portfolio</a></p>
         <ul>
-          <li><a href="/portfolio/sharesquare">ShareSquare</a></li>
           <li><a href="/portfolio/hair-drama-co">Hair Drama Co.</a></li>
           <li><a href="/portfolio/delhi-toofans">Delhi Toofans</a></li>
-          <li><a href="/portfolio/hyderabad-toofans">Hyderabad Toofans</a></li>
+          <li><a href="/portfolio/hyderabad-toofans">Hyderabad Toofans (Men’s)</a></li>
+          <li><a href="/portfolio/hyderabad-toofans-womens">Hyderabad Toofans (Women’s)</a></li>
         </ul>
         <p class="site-footer__heading site-footer__heading--spaced">For enquiries</p>
         <ul>

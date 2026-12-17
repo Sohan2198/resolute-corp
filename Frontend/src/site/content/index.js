@@ -2,10 +2,10 @@
 import home from './home';
 import about from './about';
 import portfolio from './portfolio';
-import sharesquare from './sharesquare';
 import hairDramaCo from './hairDramaCo';
 import delhiToofans from './delhiToofans';
 import hyderabadToofans from './hyderabadToofans';
+import hyderabadToofansWomens from './hyderabadToofansWomens';
 import leadership from './leadership';
 import media from './media';
 import investors from './investors';
@@ -18,7 +18,7 @@ import pressReleases from './pressReleases';
 import eventsHighlights from './eventsHighlights';
 
 const CONTENT = {
-  home, about, portfolio, sharesquare, hairDramaCo, delhiToofans, hyderabadToofans, leadership, media, investors,
+  home, about, portfolio, hairDramaCo, delhiToofans, hyderabadToofans, hyderabadToofansWomens, leadership, media, investors,
   career, pitch, faq, privacy, notFound, pressReleases, eventsHighlights,
 };
 

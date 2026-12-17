@@ -531,10 +531,9 @@ body.rg-body {
   fill: none; stroke: var(--color-mid); stroke-width: 2; stroke-dasharray: var(--len, 400);
   transition: stroke-dashoffset 1.6s var(--ease-in-out) var(--delay, 0.3s);
 }
-.rg .group-map path:nth-child(1) { --len: 440; --delay: 0.4s; }
-.rg .group-map path:nth-child(2) { --len: 80; --delay: 0.6s; }
-.rg .group-map path:nth-child(3) { --len: 440; --delay: 0.4s; }
-.rg .group-map path:nth-child(4), .rg .group-map path:nth-child(5) { --len: 200; --delay: 1.1s; }
+.rg .group-map path:nth-child(1), .rg .group-map path:nth-child(2) { --len: 370; --delay: 0.4s; }
+.rg .group-map path:nth-child(3), .rg .group-map path:nth-child(5) { --len: 290; --delay: 1.1s; }
+.rg .group-map path:nth-child(4) { --len: 90; --delay: 1.2s; }
 .rg .group-map__node {
   position: absolute; min-width: 150px; padding: 14px 22px; text-align: center;
   background: var(--color-white); border: 1px solid var(--color-line); box-shadow: 0 12px 30px rgba(16, 57, 133, 0.08);
@@ -558,17 +557,17 @@ body.rg-body {
 .rg .group-map__node--root { width: clamp(170px, 22%, 240px); padding: 18px 20px; background: var(--color-navy); border-color: var(--color-navy); left: 50%; top: 13%; --delay: 0s; }
 .rg .group-map__node--root b { font-size: 20px; color: var(--color-white); }
 .rg .group-map__node--root span { color: var(--color-light-1); }
-.rg .group-map__node--sharesquare, .rg .group-map__node--hdc, .rg .group-map__node--sports { width: clamp(130px, 20%, 210px); min-width: 0; top: 46.4%; }
-.rg .group-map__node--sharesquare { left: 16.67%; --delay: 0.9s; }
-.rg .group-map__node--hdc { left: 50%; --delay: 1s; }
-.rg .group-map__node--sports { left: 83.33%; --delay: 1.1s; }
-.rg .group-map__node--delhi, .rg .group-map__node--hyderabad { width: clamp(112px, 15%, 164px); min-width: 0; top: 82%; padding: 12px 10px; }
-.rg .group-map__node--delhi { left: 74%; --delay: 1.8s; }
-.rg .group-map__node--hyderabad { left: 92%; --delay: 1.9s; }
+.rg .group-map__node--hdc, .rg .group-map__node--sports { width: clamp(130px, 20%, 210px); min-width: 0; top: 46.4%; }
+.rg .group-map__node--hdc { left: 25%; --delay: 0.9s; }
+.rg .group-map__node--sports { left: 75%; --delay: 1s; }
+.rg .group-map__node--delhi, .rg .group-map__node--hyderabad, .rg .group-map__node--hyderabad-women { width: clamp(112px, 16%, 172px); min-width: 0; top: 82%; padding: 12px 10px; }
+.rg .group-map__node--delhi { left: 58%; --delay: 1.7s; }
+.rg .group-map__node--hyderabad { left: 75%; --delay: 1.8s; }
+.rg .group-map__node--hyderabad-women { left: 92%; --delay: 1.9s; }
 @media (max-width: 760px) {
   .rg .group-map { display: grid; gap: 12px; margin-top: 40px; aspect-ratio: auto; }
   .rg .group-map svg { display: none; }
-  .rg .group-map__node--delhi, .rg .group-map__node--hyderabad { margin-left: 26px; border-left: 3px solid var(--color-cyan); }   /* owned by Resolute Sports */
+  .rg .group-map__node--delhi, .rg .group-map__node--hyderabad, .rg .group-map__node--hyderabad-women { margin-left: 26px; border-left: 3px solid var(--color-cyan); }   /* owned by Resolute Sports */
   .rg .group-map__node { position: static; width: auto; min-width: 0; padding: 14px 18px; text-align: left; opacity: 1 !important; transform: none !important; }
 }
 
@@ -628,10 +627,10 @@ body.rg-body {
   padding: clamp(24px, 4vh, 52px) clamp(24px, 3.6vw, 52px); color: var(--color-white);
   background: var(--venture-bg); clip-path: var(--cut-lg);
 }
-.rg .venture--sharesquare { --venture-bg: linear-gradient(135deg, #2375b7, #103985); }
 .rg .venture--hdc { --venture-bg: linear-gradient(225deg, #1c59ae, #0a2a6e); }
 .rg .venture--delhi { --venture-bg: linear-gradient(135deg, #103985 10%, #1c59ae); }
 .rg .venture--hyderabad { --venture-bg: linear-gradient(225deg, #0e3a8f, #082456); }
+.rg .venture--hyderabad-women { --venture-bg: linear-gradient(135deg, #1c59ae, #0b2f77); }
 @media (min-width: 760px) { .rg .venture { grid-template-columns: 1.15fr 0.85fr; gap: clamp(24px, 3.4vw, 48px); } }
 
 @media (min-width: 1000px) and (min-height: 620px) {
@@ -643,6 +642,9 @@ body.rg-body {
     min-height: clamp(500px, calc(100svh - var(--header-h) - 70px), 680px);
     transform-origin: 50% 0; transform: scale(calc(1 - var(--cover) * 0.06)); will-change: transform;
   }
+  /* A little more room for the text, so the longer Hyderabad Toofans (Men's / Women's) cards still fit the window
+     and the deck keeps stacking on laptop screens (the script falls back to plain scrolling if any card is too tall). */
+  .rg .ventures__stack .venture { grid-template-columns: 1.25fr 0.75fr; }
 }
 .rg .ventures__stack.is-flow .venture { position: relative; top: auto; min-height: 0; transform: none; will-change: auto; }
 
@@ -788,9 +790,8 @@ body.rg-body {
 .rg .team { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 34px; }
 @media (min-width: 1000px) { .rg .team { grid-template-columns: repeat(5, 1fr); } }
 /* "Join our team" tile fills the last row, so eight executives plus the tile form complete rows */
-.rg .team li:last-child { grid-column: 1 / -1; }
 .rg .team li:last-child .team-card--join { aspect-ratio: auto; height: 100%; min-height: 150px; }
-@media (min-width: 1000px) { .rg .team li:last-child { grid-column: span 2; } }
+@media (min-width: 1000px) { .rg .team li:last-child { grid-column: span 3; } }
 .rg .team-card {
   position: relative; isolation: isolate; aspect-ratio: 1 / 1.18; overflow: hidden; background: var(--color-navy);
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
@@ -1093,10 +1094,10 @@ body.rg-body {
   color: var(--color-white); background: linear-gradient(135deg, #2375b7, #103985); clip-path: var(--cut-md);
   transition: filter 0.4s, opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
 }
-.rg .more-card--sharesquare { background: linear-gradient(135deg, #2375b7, #103985); }
 .rg .more-card--hdc { background: linear-gradient(225deg, #1c59ae, #0a2a6e); }
 .rg .more-card--delhi { background: linear-gradient(135deg, #103985 10%, #1c59ae); }
 .rg .more-card--hyderabad { background: linear-gradient(225deg, #0e3a8f, #082456); }
+.rg .more-card--hyderabad-women { background: linear-gradient(135deg, #1c59ae, #0b2f77); }
 .rg .more-card:hover { filter: brightness(1.14); }
 .rg .more-card__index { position: absolute; top: 18px; left: 26px; font-size: 54px; font-weight: 600; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.5); }
 .rg .more-card__name { font-size: clamp(22px, 2vw, 26px); font-weight: 600; line-height: 1.15; }

@@ -22,19 +22,19 @@ const html = `
       <div>
         <span class="eyebrow" data-reveal>About us</span>
         <h1 class="sr-only" id="about-title">About Resolute Group</h1>
-        <p class="about__statement" data-word-fill>A diversified investment group building and managing ventures across real estate, fashion and sports, in India and the UAE.</p>
+        <p class="about__statement" data-word-fill>A diversified investment group building and managing ventures across fashion and sports, in India.</p>
         <div class="about__body">
           <p data-reveal>Welcome to <b>Resolute Group</b>. We invest in, build and manage businesses across sectors and geographies, with a long-term view.</p>
           <p data-reveal>Under the leadership of <b>Alok Sanghi</b>, Managing Director, Resolute Group, we combine industry knowledge with disciplined investment strategy to drive sustainable financial growth.</p>
-          <p data-reveal>Resolute Corp creates opportunities by backing innovation and applying sound investment strategy. Our investments span <b>real estate, fashion and sports</b>, and each venture reflects our commitment to excellence and growth.</p>
+          <p data-reveal>Resolute Corp creates opportunities by backing innovation and applying sound investment strategy. Our investments span <b>fashion and sports</b>, and each venture reflects our commitment to excellence and growth.</p>
           <p data-reveal>We diversify across assets and geographies to support sustainable growth and manage risk, which helps the Group stay resilient as markets change.</p>
         </div>
         <dl class="about__facts" data-reveal>
           <div><dt>Legal name</dt><dd>Resolute Corp Bharat Private Limited</dd></div>
           <div><dt>Also known as</dt><dd>Resolute Group, Resolute Corp</dd></div>
-          <div><dt>Based in</dt><dd>Ahmedabad, India, with a presence in Dubai, UAE</dd></div>
-          <div><dt>Sectors</dt><dd>Real estate, fashion and sports</dd></div>
-          <div><dt>Ventures</dt><dd>ShareSquare, Hair Drama Co., Delhi Toofans and Hyderabad Toofans</dd></div>
+          <div><dt>Based in</dt><dd>Ahmedabad, India</dd></div>
+          <div><dt>Sectors</dt><dd>Fashion and sports</dd></div>
+          <div><dt>Ventures</dt><dd>Hair Drama Co., Delhi Toofans and Hyderabad Toofans (men’s and women’s)</dd></div>
         </dl>
         <a class="btn btn--navy" href="/portfolio" data-reveal data-magnetic>Explore our portfolio <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
@@ -60,7 +60,7 @@ const html = `
     <div class="pillars">
       <article class="pillar" data-reveal><span class="pillar__index" aria-hidden="true">01</span><div class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></div><h3>Strategic diversification</h3><p>Resolute Corp invests across a range of industries to build a balanced, resilient portfolio that manages risk and supports returns.</p></article>
       <article class="pillar" data-reveal data-delay="2"><span class="pillar__index" aria-hidden="true">02</span><div class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg></div><h3>Innovative investment strategies</h3><p>We combine modern investment techniques with close attention to market trends, so that each investment is well positioned for sustained growth.</p></article>
-      <article class="pillar" data-reveal data-delay="4"><span class="pillar__index" aria-hidden="true">03</span><div class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h3>A record of building ventures</h3><p>Our partnerships and investments in ShareSquare, Hair Drama Co., Delhi Toofans and Hyderabad Toofans reflect a consistent record of identifying and nurturing high-potential ventures.</p></article>
+      <article class="pillar" data-reveal data-delay="4"><span class="pillar__index" aria-hidden="true">03</span><div class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h3>A record of building ventures</h3><p>Our partnerships and investments in Hair Drama Co., Delhi Toofans and Hyderabad Toofans reflect a consistent record of identifying and nurturing high-potential ventures.</p></article>
     </div>
   </div>
 </section>

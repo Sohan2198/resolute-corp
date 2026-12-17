@@ -19,7 +19,7 @@ const html = `
       <span class="eyebrow" data-reveal>Legal</span>
       <h1 class="section-title" id="privacy-title" data-reveal data-delay="1">Privacy Policy</h1>
       <p class="privacy__meta" data-reveal data-delay="2">Last updated: <time datetime="2026-11-04">4 November 2026</time></p>
-      <p class="section-lead" data-reveal data-delay="2">Resolute Corp Bharat Private Limited (“Resolute”, “we” or “us”) respects your privacy. This policy explains what personal data we collect through this website, how we use it and the choices you have. It applies to this website only. Our ventures, ShareSquare, Hair Drama Co., Delhi Toofans and Hyderabad Toofans, publish their own policies on their own sites.</p>
+      <p class="section-lead" data-reveal data-delay="2">Resolute Corp Bharat Private Limited (“Resolute”, “we” or “us”) respects your privacy. This policy explains what personal data we collect through this website, how we use it and the choices you have. It applies to this website only. Our ventures, Hair Drama Co., Delhi Toofans and Hyderabad Toofans, publish their own policies on their own sites.</p>
     </div>
 
     <div class="privacy__grid">

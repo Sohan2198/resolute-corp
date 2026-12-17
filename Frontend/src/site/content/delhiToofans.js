@@ -19,7 +19,7 @@ const html = `
   <span class="venture__shape venture__shape--a" aria-hidden="true"></span><span class="venture__shape venture__shape--b" aria-hidden="true"></span><span class="venture__shape venture__shape--c" aria-hidden="true"></span>
   <span class="venture__ghost" aria-hidden="true">Delhi</span>
   <div class="venture__text">
-    <div class="venture__index" aria-hidden="true" data-reveal>03</div>
+    <div class="venture__index" aria-hidden="true" data-reveal>02</div>
     <h1 class="venture__name" id="venture-delhi-name"><span data-reveal="mask"><span>Delhi Toofans</span></span></h1>
     <p class="venture__award" data-reveal data-delay="1"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span>Award winners in every season since the 2024 debut</span></p>
     <ul class="venture__tags" data-reveal data-delay="1"><li>Volleyball</li><li>Prime Volleyball League</li><li>Resolute Sports</li></ul>
@@ -64,9 +64,9 @@ const html = `
       <h2 class="section-title" id="more-title">More from the Group</h2>
     </div>
     <ul class="more-ventures__grid">
-      <li><a class="more-card more-card--sharesquare" href="/portfolio/sharesquare" data-reveal data-delay="0"><span class="more-card__index" aria-hidden="true">01</span><b class="more-card__name">ShareSquare</b><span class="more-card__meta">Real estate · UAE</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="more-card more-card--hdc" href="/portfolio/hair-drama-co" data-reveal data-delay="1"><span class="more-card__index" aria-hidden="true">02</span><b class="more-card__name">Hair Drama Co.</b><span class="more-card__meta">Fashion · Lifestyle</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="more-card more-card--hyderabad" href="/portfolio/hyderabad-toofans" data-reveal data-delay="2"><span class="more-card__index" aria-hidden="true">04</span><b class="more-card__name">Hyderabad Toofans</b><span class="more-card__meta">Hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--hdc" href="/portfolio/hair-drama-co" data-reveal data-delay="0"><span class="more-card__index" aria-hidden="true">01</span><b class="more-card__name">Hair Drama Co.</b><span class="more-card__meta">Fashion · Lifestyle</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--hyderabad" href="/portfolio/hyderabad-toofans" data-reveal data-delay="1"><span class="more-card__index" aria-hidden="true">03</span><b class="more-card__name">Hyderabad Toofans (Men’s)</b><span class="more-card__meta">Men’s hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--hyderabad-women" href="/portfolio/hyderabad-toofans-womens" data-reveal data-delay="2"><span class="more-card__index" aria-hidden="true">04</span><b class="more-card__name">Hyderabad Toofans (Women’s)</b><span class="more-card__meta">Women’s hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
     </ul>
   </div>
 </section>

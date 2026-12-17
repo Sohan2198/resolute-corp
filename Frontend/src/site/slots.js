@@ -6,6 +6,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import useBlogPosts, { isoDate } from './useBlogPosts';
 import { observeReveal } from './runtime';
+import { ConsentGate } from './privacy/PrivacyNotice';
 
 const PITCH_FORM_URL = 'https://forms.office.com/Pages/ResponsePage.aspx?id=Nuzr3ZxEQEeJ3Y8lwpCrElEh8u2_oLhFtowKYPoXBaNUQVlHQkZOWExUQlU4TEQ3Sjk4VVFXTk5UOC4u&embed=true';
 // The same form outside the frame: Microsoft shows a "Fill out the form" screen instead of the form in browsers
@@ -65,8 +66,16 @@ export function FooterPosts({ count = 3 }) {
   ));
 }
 
-/** The existing Microsoft Forms pitch form. */
+/** The existing Microsoft Forms pitch form, shown once the visitor consents under the Pitch Us privacy notice. */
 export function PitchForm() {
+  return (
+    <ConsentGate id="pitch-us">
+      <PitchFormEmbed />
+    </ConsentGate>
+  );
+}
+
+function PitchFormEmbed() {
   return (
     <div className="embed embed--form">
       <iframe
@@ -84,11 +93,20 @@ export function PitchForm() {
   );
 }
 
+/** The existing Keka careers portal, shown once the visitor consents under the Careers privacy notice. */
+export function CareerJobs() {
+  return (
+    <ConsentGate id="careers">
+      <CareerJobsEmbed />
+    </ConsentGate>
+  );
+}
+
 /**
- * The existing Keka careers portal. Opening a job (or going back to the list) loads a new Keka page at the top of
+ * The Keka careers portal itself. Opening a job (or going back to the list) loads a new Keka page at the top of
  * the frame, while the visitor may be scrolled far down it; bring the top of the frame into view each time.
  */
-export function CareerJobs() {
+function CareerJobsEmbed() {
   const frameRef = useRef(null);
   const loads = useRef(0);
   const onFrameLoad = () => {

@@ -19,7 +19,7 @@ const html = `
   <span class="venture__shape venture__shape--a" aria-hidden="true"></span><span class="venture__shape venture__shape--b" aria-hidden="true"></span><span class="venture__shape venture__shape--c" aria-hidden="true"></span>
   <span class="venture__ghost" aria-hidden="true">Hair Drama</span>
   <div class="venture__text">
-    <div class="venture__index" aria-hidden="true" data-reveal>02</div>
+    <div class="venture__index" aria-hidden="true" data-reveal>01</div>
     <h1 class="venture__name" id="venture-hdc-name"><span data-reveal="mask"><span>Hair Drama Co.</span></span></h1>
     <ul class="venture__tags" data-reveal data-delay="1"><li>Fashion</li><li>Lifestyle</li><li>Since 2015</li></ul>
     <p class="venture__desc" data-reveal data-delay="2">Hair Drama Co. turns hair into a fashion statement. A holistic hair fashion brand, it creates luxurious, handmade accessories for women and girls. Since 2015, it has pioneered the category in India and was the first Indian hair fashion brand to secure licences from Disney India, Emily in Paris and Barbie.</p>
@@ -63,9 +63,9 @@ const html = `
       <h2 class="section-title" id="more-title">More from the Group</h2>
     </div>
     <ul class="more-ventures__grid">
-      <li><a class="more-card more-card--sharesquare" href="/portfolio/sharesquare" data-reveal data-delay="0"><span class="more-card__index" aria-hidden="true">01</span><b class="more-card__name">ShareSquare</b><span class="more-card__meta">Real estate · UAE</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="more-card more-card--delhi" href="/portfolio/delhi-toofans" data-reveal data-delay="1"><span class="more-card__index" aria-hidden="true">03</span><b class="more-card__name">Delhi Toofans</b><span class="more-card__meta">Volleyball · PVL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li><a class="more-card more-card--hyderabad" href="/portfolio/hyderabad-toofans" data-reveal data-delay="2"><span class="more-card__index" aria-hidden="true">04</span><b class="more-card__name">Hyderabad Toofans</b><span class="more-card__meta">Hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--delhi" href="/portfolio/delhi-toofans" data-reveal data-delay="0"><span class="more-card__index" aria-hidden="true">02</span><b class="more-card__name">Delhi Toofans</b><span class="more-card__meta">Volleyball · PVL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--hyderabad" href="/portfolio/hyderabad-toofans" data-reveal data-delay="1"><span class="more-card__index" aria-hidden="true">03</span><b class="more-card__name">Hyderabad Toofans (Men’s)</b><span class="more-card__meta">Men’s hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li><a class="more-card more-card--hyderabad-women" href="/portfolio/hyderabad-toofans-womens" data-reveal data-delay="2"><span class="more-card__index" aria-hidden="true">04</span><b class="more-card__name">Hyderabad Toofans (Women’s)</b><span class="more-card__meta">Women’s hockey · HIL</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
     </ul>
   </div>
 </section>

@@ -12,6 +12,7 @@ import DesignPage from './site/DesignPage';
 import BlogList from './site/pages/BlogList';
 import BlogPost from './site/pages/BlogPost';
 import NotFound from './site/pages/NotFound';
+import PrivacyNoticePage from './site/pages/PrivacyNoticePage';
 
 // Admin Components: downloaded only when an admin page is opened (the blog editor is large),
 // so visitors to the website do not load them.
@@ -44,10 +45,10 @@ function App() {
               <Route index element={page('home')} />
               <Route path="about" element={page('about')} />
               <Route path="portfolio" element={page('portfolio')} />
-              <Route path="portfolio/sharesquare" element={page('sharesquare')} />
               <Route path="portfolio/hair-drama-co" element={page('hairDramaCo')} />
               <Route path="portfolio/delhi-toofans" element={page('delhiToofans')} />
               <Route path="portfolio/hyderabad-toofans" element={page('hyderabadToofans')} />
+              <Route path="portfolio/hyderabad-toofans-womens" element={page('hyderabadToofansWomens')} />
               <Route path="leadership" element={page('leadership')} />
               <Route path="media" element={page('media')} />
               <Route path="press-releases" element={page('pressReleases')} />
@@ -58,6 +59,7 @@ function App() {
               <Route path="pitch" element={page('pitch')} />
               <Route path="faq" element={page('faq')} />
               <Route path="privacy-policy" element={page('privacy')} />
+              <Route path="privacy-notice/:id" element={<PrivacyNoticePage />} />
               <Route path="blog" element={<BlogList />} />
               <Route path="blog/:slug" element={<BlogPost />} />
               <Route path="*" element={<NotFound />} />

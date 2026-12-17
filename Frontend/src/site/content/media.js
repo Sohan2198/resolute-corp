@@ -32,7 +32,7 @@ const html = `
     <a class="featured-story" href="https://www.aninews.in/news/sports/hockey/hyderabad-toofans-bag-bronze-medal-in-the-mens-hockey-india-league-2025-2620260126203001/" target="_blank" rel="noopener noreferrer" data-news-featured data-reveal>
       <div class="featured-story__media"><img src="/assets/img/hil_bronze.webp" alt="Hyderabad Toofans celebrating their Hockey India League bronze medal" width="1920" height="801" loading="lazy" decoding="async"></div>
       <div class="featured-story__body">
-        <span class="featured-story__meta">Latest · ANI News · <time datetime="2026-01-26">26 Jan 2026</time></span>
+        <span class="featured-story__meta">Featured · ANI News · <time datetime="2026-01-26">26 Jan 2026</time></span>
         <h3 class="featured-story__title">Hyderabad Toofans bag bronze medal in the men's Hockey India League 2025-26</h3>
         <p class="featured-story__text">Hyderabad Toofans clinched third place in the Men’s Hero Hockey India League, defeating HIL GC 4–3 in a high-scoring match at the Kalinga Hockey Stadium.</p>
         <span class="arrow-link">Read the full story <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
@@ -40,6 +40,12 @@ const html = `
     </a>
 
     <div class="story-grid" data-news-grid>
+      <article class="story-card" data-category="hockey">
+        <div class="story-card__meta"><span>Hockey · Telangana Today</span><time datetime="2026-12-09">9 Dec 2026</time></div>
+        <h3 class="story-card__title">Hyderabad Toofans enter women’s Hockey India League with acquisition of Shrachi Bengal Tigers</h3>
+        <p class="story-card__text">Resolute Sports has acquired the Shrachi Bengal Tigers women’s franchise, which will compete as Hyderabad Toofans in the Hockey India League, giving the organisation teams in both competitions.</p>
+        <div class="story-card__links"><a class="arrow-link" href="https://telanganatoday.com/hyderabad-toofans-enter-womens-hockey-india-league-with-acquisition-of-shrachi-bengal-tigers" target="_blank" rel="noopener noreferrer">Read the full story<span class="sr-only">: Hyderabad Toofans enter women’s Hockey India League with acquisition of Shrachi Bengal Tigers</span> <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      </article>
       <article class="story-card" data-category="volley">
         <div class="story-card__meta"><span>Volleyball · Telangana Today</span><time datetime="2025-10-23">23 Oct 2025</time></div>
         <h3 class="story-card__title">Delhi Toofans stun Kolkata Thunderbolts; Goa Guardians seal semifinal spot</h3>

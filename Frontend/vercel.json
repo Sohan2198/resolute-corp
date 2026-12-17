@@ -1,6 +1,7 @@
 {
   "trailingSlash": false,
   "redirects": [
+    { "source": "/portfolio/sharesquare", "destination": "/portfolio", "statusCode": 301 },
     { "source": "/10-reasons-to-invest-in-off-plan-properties-in-dubai", "destination": "/blog/10-reasons-to-invest-in-off-plan-properties-in-dubai", "statusCode": 301 },
     { "source": "/3-guardrails-of-investing-essential-tips-for-long-term-success", "destination": "/blog/3-guardrails-of-investing-essential-tips-for-long-term-success", "statusCode": 301 },
     { "source": "/3-new-ways-to-invest-in-dubai-properties", "destination": "/blog/3-new-ways-to-invest-in-dubai-properties", "statusCode": 301 },
@@ -108,10 +109,10 @@
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/about", "destination": "/seo-pages/about.html" },
     { "source": "/portfolio", "destination": "/seo-pages/portfolio.html" },
-    { "source": "/portfolio/sharesquare", "destination": "/seo-pages/portfolio/sharesquare.html" },
     { "source": "/portfolio/hair-drama-co", "destination": "/seo-pages/portfolio/hair-drama-co.html" },
     { "source": "/portfolio/delhi-toofans", "destination": "/seo-pages/portfolio/delhi-toofans.html" },
     { "source": "/portfolio/hyderabad-toofans", "destination": "/seo-pages/portfolio/hyderabad-toofans.html" },
+    { "source": "/portfolio/hyderabad-toofans-womens", "destination": "/seo-pages/portfolio/hyderabad-toofans-womens.html" },
     { "source": "/leadership", "destination": "/seo-pages/leadership.html" },
     { "source": "/media", "destination": "/seo-pages/media.html" },
     { "source": "/scheme-of-arrangement", "destination": "/seo-pages/scheme-of-arrangement.html" },
@@ -124,6 +125,9 @@
     { "source": "/blog", "destination": "/seo-pages/blog.html" },
     { "source": "/resolutesports", "destination": "/seo-pages/resolutesports.html" },
     { "source": "/sponsorship-privacy-notice", "destination": "/seo-pages/sponsorship-privacy-notice.html" },
+    { "source": "/privacy-notice/pitch-us", "destination": "/seo-pages/privacy-notice/pitch-us.html" },
+    { "source": "/privacy-notice/careers", "destination": "/seo-pages/privacy-notice/careers.html" },
+    { "source": "/privacy-notice/fan-contest", "destination": "/seo-pages/privacy-notice/fan-contest.html" },
     { "source": "/blog/:slug", "destination": "/api/blog-page?slug=:slug" },
     {
       "source": "/((?!api/).*)",
